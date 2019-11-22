@@ -1,0 +1,1 @@
+[[RxJava|RxJava: Reactive Extensions for the JVM]] 는 [Reactive Extensions](http://reactivex.io/)(a library for composing asynchronous and event-based programs by using observable sequences)에 대한 Java VM 구현체이다. 
