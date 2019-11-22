@@ -2,9 +2,9 @@
 [![codecov.io](http://codecov.io/github/ReactiveX/RxJava/coverage.svg?branch=3.x)](https://codecov.io/gh/ReactiveX/RxJava/branch/3.x)
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/io.reactivex.rxjava3/rxjava/badge.svg)](https://maven-badges.herokuapp.com/maven-central/io.reactivex.rxjava3/rxjava)
 
-[[RxJava|RxJava: Reactive Extensions for the JVM]] 는 [Reactive Extensions](http://reactivex.io/)(a library for composing asynchronous and event-based programs by using observable sequences)에 대한 Java VM 구현체이다. 
+[[RxJava|RxJava: Reactive Extensions for the JVM]] 는 [Reactive Extensions](http://reactivex.io/)(a library for composing asynchronous and event-based programs by using observable sequences)에 대한 Java 구현체이다. 
 
-[옵저버 패턴(Observer pattern)](http://en.wikipedia.org/wiki/Observer_pattern) 을 확장하여 데이터/이벤트 시퀀스를 지원하고 low-level threading, synchronization, thread-safety 및 concurrent data structures 와 같은 고려사항 들을 추상화하면서 시퀀스들을 선언적으로 구성 할 수 있게 하는 연산자들을 추가하였다.
+RxJava는 [옵저버 패턴(Observer pattern)](http://en.wikipedia.org/wiki/Observer_pattern) 을 확장하여 데이터/이벤트 시퀀스를 지원하고 여러 시퀀스들을 선언적으로 조합하여 구성 할 수 있는 연산자들을 추가하였으며, 동시에 추상화를 통해 low-level threading, synchronization, thread-safety 및 concurrent data structures 와 같은 고민거리들을 날려버렸다.
 
 #### Version 3.x ([Javadoc](http://reactivex.io/RxJava/3.x/javadoc/))
 
